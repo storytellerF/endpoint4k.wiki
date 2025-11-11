@@ -1,0 +1,14 @@
+Welcome to the endpoint4k wiki!
+
+API 分为GET 类和POST 类，在代码中分别对应AbstractSafeEndpoint 和AbstractMutationEndpoint。它们有很多的子类，区别是Query，Path 哪种的组合。
+通过不同的组合方式有
+
+safeEndpoint，mutationEndpoint：没有Query和Path
+
+safeEndpointWithPath，mutationEndpointWithPath：只有Path
+
+safeEndpointWithQuery，mutationEndpointWithQuery：只有Query
+
+safeEndpointWithQueryAndPath，mutationEndpointWithQueryAndPath：Query和Path 都有
+
+可以通过对应的方法定义一个Endpoint。
